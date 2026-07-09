@@ -1,5 +1,9 @@
 # REPLASTE - C242-PS448
 
+> 🎓 **Project MSIB Bangkit Academy led by Dicoding**
+> 
+> This project was developed as a Capstone Project for the **Magang dan Studi Independen Bersertifikat (MSIB)** program at **Bangkit Academy led by Google, Tokopedia, Gojek, & Traveloka (Dicoding)**.
+
 ## Table of Contents
 
 1. [Team C242-PS448 - MD](#Team-C242-PS448---md)
@@ -19,7 +23,7 @@
 
 ## REPLASTE
 
-this application can detect and classify various plastic waste items using computer vision and a Convolutional Neural Network (CNN) model. By integrating this AI-powered recognition capability into the app, we can offer users real-time guidance on the appropriate recycling or disposal methods for each type of plastic. This will empower individuals to make more informed decisions and develop sustainable waste management habits.
+This application can detect and classify various plastic waste items using computer vision and a Convolutional Neural Network (CNN) model. By integrating this AI-powered recognition capability into the app, we can offer users real-time guidance on the appropriate recycling or disposal methods for each type of plastic. This will empower individuals to make more informed decisions and develop sustainable waste management habits.
 
 ## Technology
 1. Android Studio
